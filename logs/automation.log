@@ -1,0 +1,13 @@
+18:41:12.835 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:14)oggger - **** Starting AccountRegistrationTest ****
+18:41:12.912 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:17)oggger - Clicked MyAccount
+18:41:13.308 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:19)oggger - Clicked on MyRegistration
+18:41:13.309 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:22)oggger - Providing Customer details
+18:41:14.537 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:35)oggger - Validating confirmation message
+18:41:14.569 [main] ERROR testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:41)oggger - Test Failed
+18:41:14.569 [main] DEBUG testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:42)oggger - Debug logs..
+18:46:34.366 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:14)oggger - **** Starting AccountRegistrationTest ****
+18:46:34.499 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:17)oggger - Clicked MyAccount
+18:46:35.267 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:19)oggger - Clicked on MyRegistration
+18:46:35.270 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:22)oggger - Providing Customer details
+18:46:36.823 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:35)oggger - Validating confirmation message
+18:46:36.880 [main] INFO  testCases.AccountRegistrationTest.verify_account_registration(AccountRegistrationTest.java:50)oggger - Finished AccountRegistrationTest
